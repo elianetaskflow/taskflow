@@ -4,7 +4,7 @@ ESCREVER " Qual é a tua tarefa?"
 LER nome_tarefa
 SE nome_tarefa = "" ENTÃO
 ESCREVER " Qual é a tua tarefa primeiro?!"
-SENão
+SENÃO
 GUARDAR nome_tarefa na lista 
 ESCREVER "Tarefa adicionada!" 
 FIM SE
