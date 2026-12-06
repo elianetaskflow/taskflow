@@ -1,0 +1,11 @@
+## Algoritmo 2 - Ver Tarefas
+
+INICIO
+  SE lista está vazia ENTÃO
+    ESCREVER "Não tens tarefas!"
+  SENÃO
+    PARA CADA tarefa Na lista FAZER
+      ESCREVER tarefa
+    FIM PARA
+  FIM SE
+FIM
