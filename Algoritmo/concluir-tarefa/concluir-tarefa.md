@@ -1,4 +1,4 @@
-# Algoritmo 3 - Concluir Tarefa
+## Algoritmo 3 - Concluir Tarefa
 
 INICIO
   ESCREVER "Qual tarefa queres concluir?"
