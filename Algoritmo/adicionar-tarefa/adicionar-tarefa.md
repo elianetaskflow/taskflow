@@ -1,4 +1,4 @@
-# Algoritmo 1 - Adicionar Tarefa
+## Algoritmo 1 - Adicionar Tarefa
 
 INICIO
   ESCREVER "Qual é a tua tarefa?"
